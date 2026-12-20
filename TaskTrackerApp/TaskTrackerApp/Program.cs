@@ -6,7 +6,7 @@ namespace TaskTrackerApp
     {
         public static void Main(string[] args)
         {
-
+            MainMenu.ShowMainAppMenu(); // static void: show main menu ui & get the user to navigate
 
         }
 
